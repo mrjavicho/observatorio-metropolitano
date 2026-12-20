@@ -1,0 +1,16 @@
+{
+  "fechaCorte": "2026-12-14",
+  "comentario": "Encuesta de percepción ciudadana del mismo tablero, sobre la respuesta recibida. Son 29 respuestas: no es una muestra representativa de las personas usuarias.",
+  "alcance": "Toda la ATU, no solo el Metropolitano.",
+  "fuente": {
+    "nombre": "PCM, Tablero de Control de la Gestión de Reclamos (entidad ATU)",
+    "url": "https://www.gob.pe/118032-tablero-de-control-de-la-gestion-de-reclamos"
+  },
+  "fuentePowerBi": {
+    "nombre": "Tablero Power BI del Libro de Reclamaciones digital",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODVlY2I1MjEtMzYxZi00Yjk4LWJlNWItNzM1OGYzOWE1OThjIiwidCI6IjM0YjQ4ZTRlLTI1MTktNDA2MC1hMDllLTViMDVkOTAxYTRkNyJ9"
+  },
+  "respuestas": 29,
+  "muyMala": 28,
+  "mala": 1
+}

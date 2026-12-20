@@ -1,0 +1,271 @@
+{
+  "fechaCorte": "2026-12-14",
+  "comentario": "Enlaces citados en el informe de investigación. El tablero guarda la cifra y el enlace; no vuelve a descargar la fuente al abrirse la página.",
+  "grupos": [
+    {
+      "nombre": "Reclamos de la ATU",
+      "enlaces": [
+        {
+          "titulo": "PCM, Tablero de Control de la Gestión de Reclamos",
+          "url": "https://www.gob.pe/118032-tablero-de-control-de-la-gestion-de-reclamos",
+          "nota": "Serie mensual, resultados, canales, motivos, tiempos y encuesta. Corte del 14 de diciembre de 2026 a las 06:06."
+        },
+        {
+          "titulo": "Power BI del Libro de Reclamaciones digital",
+          "url": "https://app.powerbi.com/view?r=eyJrIjoiODVlY2I1MjEtMzYxZi00Yjk4LWJlNWItNzM1OGYzOWE1OThjIiwidCI6IjM0YjQ4ZTRlLTI1MTktNDA2MC1hMDllLTViMDVkOTAxYTRkNyJ9",
+          "nota": "Misma información, en el tablero embebido."
+        },
+        {
+          "titulo": "PCM, manual del tablero del Libro de Reclamaciones digital",
+          "url": "https://www.gob.pe/institucion/pcm/informes-publicaciones/6290499-manual-de-uso-tablero-de-informacion-del-ldr-digital",
+          "nota": null
+        },
+        {
+          "titulo": "ATU, rendición de cuentas de titulares 2024",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/7855606/6621682-informe-de-rendicion-de-cuentas-de-titulares-por-periodo-anual-ano-2024.pdf",
+          "nota": "356 reclamos; 53 denegados; 8 aceptados; 4 días hábiles."
+        },
+        {
+          "titulo": "ATU, portal de memorias y rendiciones",
+          "url": "https://transparencia.atu.gob.pe/PTE/Memoria/",
+          "nota": "Memoria 2024, memoria 2025 y rendición 2025. El informe no cita PDF directo de esos tres."
+        }
+      ]
+    },
+    {
+      "nombre": "Indecopi y consumo",
+      "enlaces": [
+        {
+          "titulo": "Buscador de resoluciones",
+          "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+          "nota": "Aquí se busca cada número de resolución."
+        },
+        {
+          "titulo": "Reclama Virtual",
+          "url": "https://www.gob.pe/10430-reclamar-de-forma-virtual",
+          "nota": null
+        },
+        {
+          "titulo": "Libro de Reclamaciones",
+          "url": "https://consumidor.gob.pe/libro-de-reclamaciones/",
+          "nota": null
+        },
+        {
+          "titulo": "Solicitud de acceso público",
+          "url": "https://servicio.indecopi.gob.pe/appSACTransparencia/pgw_inicio.seam",
+          "nota": null
+        },
+        {
+          "titulo": "Código de Protección y Defensa del Consumidor, 3.ª edición oficial",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/3429986/3.%20Tercera%20Edicio%CC%81n%20Oficial%20del%20Codigo%20de%20Proteccio%CC%81n%20y%20Defensa%20del%20Consumidor%20y%20Normas%20Complementarias.pdf.pdf",
+          "nota": null
+        },
+        {
+          "titulo": "Ley 31435",
+          "url": "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31435-TXM.pdf",
+          "nota": "Plazo de 15 días hábiles del Libro de Reclamaciones de consumo."
+        },
+        {
+          "titulo": "El ABC para constituir una asociación de consumidores",
+          "url": "https://repositorio.indecopi.gob.pe/backend/api/core/bitstreams/96d410e8-2fe4-40c5-a3c3-1da2dc2a8a07/content",
+          "nota": null
+        }
+      ]
+    },
+    {
+      "nombre": "Canales, plazos y transparencia",
+      "enlaces": [
+        {
+          "titulo": "ATU, canales de atención del Metropolitano",
+          "url": "https://www.gob.pe/institucion/atu/noticias/1054706",
+          "nota": null
+        },
+        {
+          "titulo": "ATU, contacto, WhatsApp y teléfonos",
+          "url": "https://www.gob.pe/institucion/atu/contacto-y-numeros-de-emergencias",
+          "nota": null
+        },
+        {
+          "titulo": "Portal QR de la ATU",
+          "url": "https://portal.atu.gob.pe/QR/",
+          "nota": null
+        },
+        {
+          "titulo": "Hoja de Reclamaciones del Metropolitano, copia de enero de 2024",
+          "url": "https://web.archive.org/web/2024/https://www.metropolitano.gob.pe/atencion-al-usuario/hoja-de-reclamaciones/",
+          "nota": null
+        },
+        {
+          "titulo": "Libro de Reclamaciones de la ATU",
+          "url": "https://reclamos.servicios.gob.pe/?institution_id=27",
+          "nota": null
+        },
+        {
+          "titulo": "gob.pe, reclamos ante una entidad pública",
+          "url": "https://www.gob.pe/reclamos",
+          "nota": null
+        },
+        {
+          "titulo": "DS 007-2020-PCM",
+          "url": "https://www.sunat.gob.pe/institucional/contactenos/libroReclamaciones/normas/ds007-2020-PCM.pdf",
+          "nota": null
+        },
+        {
+          "titulo": "Defensoría del Pueblo",
+          "url": "https://www.gob.pe/10179-presentar-queja-ante-la-defensoria-del-pueblo",
+          "nota": null
+        },
+        {
+          "titulo": "ATU, mesa de partes virtual",
+          "url": "https://www.gob.pe/12413-acceder-a-la-mesa-de-partes-virtual-de-la-atu",
+          "nota": null
+        },
+        {
+          "titulo": "Acceso a la información pública",
+          "url": "https://www.gob.pe/es/20399-solicitar-acceso-a-la-informacion-publica",
+          "nota": null
+        },
+        {
+          "titulo": "TUO de la Ley 27444 (julio de 2026)",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10399631/8441836-tuo-ley-27444-ley-procedimiento-administrativo-general-julio-2026-ok.pdf",
+          "nota": null
+        },
+        {
+          "titulo": "TUO de la Ley 27806 y su reglamento",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/9503343/7779376-tuo-de-ley-de-transparencia-y-acceso-a-la-informacion-publica-y-su-reglamento.pdf",
+          "nota": null
+        },
+        {
+          "titulo": "ATU, directiva de acceso a la información (RGG 093-2025-ATU/GG)",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/8343368/6947304-rgg-093-2025-atu-gg.pdf",
+          "nota": null
+        },
+        {
+          "titulo": "Portal SAIP de la ATU",
+          "url": "https://soluciones.atu.gob.pe/saip_portal",
+          "nota": "Protegido con reCAPTCHA."
+        }
+      ]
+    },
+    {
+      "nombre": "Servicio, operadores y evidencia",
+      "enlaces": [
+        {
+          "titulo": "RPE 059-2025-ATU/PE, concesión de recaudo",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/7631298/6470640-059-2025-atu-pe.pdf",
+          "nota": "ACS Solutions Perú S.A."
+        },
+        {
+          "titulo": "Wikipedia, Metropolitano (Lima), concesionarios",
+          "url": "https://es.wikipedia.org/wiki/Metropolitano_(Lima)",
+          "nota": "Lista de operadores citada en el informe. Conviene contrastarla con la ATU."
+        },
+        {
+          "titulo": "ATU, SICM",
+          "url": "https://www.gob.pe/institucion/atu/campa%C3%B1as/144354-monitoreamos-la-flota-en-tiempo-real-conoce-el-sicm-de-la-atu",
+          "nota": "GPS de gestión interna. No se encontró API pública."
+        },
+        {
+          "titulo": "Plaza Cívica, GTFS de Lima y Callao",
+          "url": "https://plazacivica.pe/casos/digitalizacion-de-datos-de-transporte-urbano-en-lima-y-callao/",
+          "nota": "Datos programados, no posiciones en tiempo real."
+        },
+        {
+          "titulo": "Metrovivo",
+          "url": "https://metrovivo.com/",
+          "nota": "GPS colaborativo. Indicio, no dato oficial."
+        },
+        {
+          "titulo": "Datos abiertos del Metropolitano (rpt027)",
+          "url": "https://sistemas.protransporte.gob.pe/DatosAbiertos/Metropolitano/rpt027",
+          "nota": "Respondió 403. No se pudo leer."
+        },
+        {
+          "titulo": "Consentimiento y DS 016-2024-JUS",
+          "url": "https://estudiougaz.com/publicaciones/el-consentimiento-en-el-nuevo-reglamento-de-proteccion-de-datos-personales/",
+          "nota": "Reglamento vigente desde el 31 de marzo de 2025."
+        },
+        {
+          "titulo": "Feriados 2026",
+          "url": "https://musuq.pe/blog/feriados-2026-peru/",
+          "nota": "Referencia para el futuro cálculo de días hábiles. No es norma."
+        }
+      ]
+    },
+    {
+      "nombre": "Operadores, finanzas y pasajeros",
+      "enlaces": [
+        {
+          "titulo": "MEF, registro nacional de contratos APP y PA",
+          "url": "https://www.mef.gob.pe/contenidos/inv_privada/normas/app/Indice_Contratos_APP_PA.pdf",
+          "nota": "Los cinco concesionarios de servicio y los que no atienden al pasajero."
+        },
+        {
+          "titulo": "MTC, Anuario Estadístico 2025",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10385630/344726-anuario-estadistico-2025.pdf?v=1785534464",
+          "nota": "Pasajeros troncales y alimentadores, cuadros 8.5 a 8.7. En miles. Incluye pases libres."
+        },
+        {
+          "titulo": "Infobae, devolución de la reserva del 4 %",
+          "url": "https://www.infobae.com/peru/2025/03/31/interminables-colas-personas-apretadas-y-buses-antiguos-en-el-metropolitano-pero-la-atu-destino-mas-de-s33-millones-a-empresas-concesionarias/",
+          "nota": "31 de marzo de 2025. Total anunciado S/ 33 680 178,90."
+        },
+        {
+          "titulo": "Infobae, laudos de unos S/ 800 millones",
+          "url": "https://www.infobae.com/peru/2025/09/11/metropolitano-en-peligro-de-no-continuar-con-servicio-por-laudos-arbitrales-de-s800-millones-atu-afirmo-no-contar-con-presupuesto/",
+          "nota": "11 de setiembre de 2025. La ATU ante el Congreso, sin partida."
+        },
+        {
+          "titulo": "LexLatin, laudo de Perú Masivo",
+          "url": "https://lexlatin.com/noticias/peru-masivo-es-favorecido-en-demanda-contra-municipalidad-metropolitana-de-lima",
+          "nota": "13 de marzo de 2016. S/ 56,4 millones. El pago no está verificado."
+        },
+        {
+          "titulo": "Laudo parcial 0466-2021-CCL",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/4088809/A-000131-2021-ATU%20Laudo%20Transvial%20Lima%20SAC%20Lima%20Vias%20Express%20SA%20-%20ATU%20%28Cuarto%20Trimestre%2023.12.22%29.pdf?v=1675439870",
+          "nota": "23 de diciembre de 2022. Sin monto."
+        },
+        {
+          "titulo": "Correo, excedente de pasajes 2010–2018",
+          "url": "https://diariocorreo.pe/edicion/lima/operadores-metropolitano-no-devolvieron-287-millones-excedente-cobro-pasajes-video-867323/",
+          "nota": "28 de enero de 2019. Más de S/ 287 millones, según la Contraloría."
+        },
+        {
+          "titulo": "Andina, subsidio DU 091-2020",
+          "url": "https://andina.pe/agencia/noticia-gobierno-oficializa-subsidio-s-134-millones-al-metropolitano-809084.aspx",
+          "nota": "7 de agosto de 2020. S/ 13 433 659. El titular y el texto de la nota dicen S/ 13,4 millones; solo la dirección web dice «134». Revisado el 20 de diciembre de 2026."
+        },
+        {
+          "titulo": "Gestión, adenda estructural",
+          "url": "https://gestion.pe/economia/metropolitano-arrancaria-etapa-operativa-en-2027-que-sucedera-cuando-se-concrete-noticia/",
+          "nota": "Al 15 de noviembre de 2026 seguía en el MEF."
+        },
+        {
+          "titulo": "ATU, adenda estructural",
+          "url": "https://www.gob.pe/institucion/atu/noticias/1397805-atu-encamina-inicio-formal-de-operaciones-del-metropolitano-con-nueva-adenda-estructural",
+          "nota": null
+        },
+        {
+          "titulo": "Indecopi, Mira a quién le compras",
+          "url": "https://enlinea.indecopi.gob.pe/miraaquienlecompras/#/inicio",
+          "nota": "No se consultó. Hace falta un navegador."
+        },
+        {
+          "titulo": "Modaxo, marca Novvan",
+          "url": "https://modaxo.com/our-brands/novvan/",
+          "nota": "Compra en 2026 del negocio de tránsito de Conduent."
+        },
+        {
+          "titulo": "Contrato de buses, copia no oficial",
+          "url": "https://www.lawinsider.com/es/contracts/9u2Fr1VQsei",
+          "nota": "Cláusulas 8.13, 11.4 y 20. Law Insider cita el PDF de Protransporte."
+        },
+        {
+          "titulo": "Contrato de recaudo, copia no oficial",
+          "url": "https://www.lawinsider.com/es/contracts/1qeYe5un8w7",
+          "nota": "Cláusula 8.15 y 11.4."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "fechaCorte": "2026-12-14",
+  "comentario": "Los borradores no se han enviado. Antes de presentarlos hay que completar los datos de quien solicita y decidir quién firma. La directiva de la ATU (RGG 093-2025-ATU/GG) aclara que procesar datos que ya existen no cuenta como crear información. El pedido a la ATU también pide los reclamos del Metropolitano por concesionario, los estados financieros de 2015 a 2025, la recaudación y el fideicomiso, los laudos y los reportes de la cláusula 11.4. Si se deniega por reserva, el camino es apelar al Tribunal de Transparencia.",
+  "vacios": [
+    "No hay cifras separadas para el Metropolitano ni por tipo de problema del servicio (frecuencia, ventilación, hacinamiento).",
+    "El tablero solo cubre la plataforma digital del Libro de Reclamaciones, no la Hoja del Metropolitano, Aló ATU ni WhatsApp.",
+    "Los reportes de datos abiertos de la ATU (rpt025 a rpt031, sobre reclamos, quejas y canales del Metropolitano) respondieron 403 y no hay copia archivada.",
+    "Indecopi y la Defensoría del Pueblo no publican cifras específicas del Metropolitano.",
+    "El tablero no define la categoría archivado.",
+    "El plazo de la Hoja de Reclamaciones del Metropolitano, y si permite consultar el estado, sigue sin verificar.",
+    "No está verificado si Aló ATU o el WhatsApp entregan un código de seguimiento.",
+    "El portal de datos abiertos de la ATU y la existencia de un GTFS o GPS público siguen sin verificar. El SICM es interno.",
+    "Los estados financieros de los concesionarios de 2015 a 2026 no son públicos. Solo están los de 2011 a 2014 en Datos Perú.",
+    "No hay una cifra pública de recaudación anual en soles del Metropolitano ni del reparto entre operadores."
+  ],
+  "pendientes": [
+    "Campos actuales de la Hoja del Metropolitano: lo descrito viene de una copia archivada de enero de 2024.",
+    "Competencia exacta de SUTRAN, que no parece aplicar al Metropolitano.",
+    "Niveles de servicio exigidos en los contratos de concesión.",
+    "Consulta RUC de SUNAT (pide captcha) y la fecha del cambio de denominación de ACS Solutions Perú a Novvan Perú.",
+    "Inscripción en la SMV: el servicio de datos abiertos respondió error 500.",
+    "Sanciones en «Mira a quién le compras»: la página no se consultó.",
+    "Pago del laudo de 2016 a favor de Perú Masivo (S/ 56,4 millones).",
+    "Contrato de fideicomiso de administración, que no se encontró publicado."
+  ],
+  "siNoResponde": [
+    {
+      "titulo": "Guardar el cargo",
+      "detalle": "Conservar el número de expediente y la fecha de presentación."
+    },
+    {
+      "titulo": "Esperar el plazo",
+      "detalle": "10 días hábiles. Si hay prórroga, la entidad debe comunicarla."
+    },
+    {
+      "titulo": "Denegatoria tácita",
+      "detalle": "Sin respuesta en el plazo, el pedido se considera denegado (TUO de la Ley 27806, art. 11)."
+    },
+    {
+      "titulo": "Apelar al Tribunal de Transparencia",
+      "detalle": "Ante denegatoria expresa, incluida la que invoque reserva, secreto comercial o secreto tributario, el reglamento da 15 días hábiles para apelar al Tribunal de Transparencia. Ante denegatoria tácita no hay plazo perentorio. La apelación puede presentarse ante la ATU o ante el Tribunal."
+    },
+    {
+      "titulo": "Vía judicial",
+      "detalle": "Agotada la vía administrativa, cabe el proceso de hábeas data."
+    }
+  ],
+  "solicitudes": [
+    {
+      "id": "atu",
+      "destinatario": "ATU",
+      "donde": "Portal SAIP de la ATU (tiene reCAPTCHA, así que lo presenta una persona), Portal del Ciudadano o mesa de partes. La directiva RGG 093-2025-ATU/GG indica que la mesa de partes recibe solicitudes físicas, digitales o por correo.",
+      "plazo": "10 días hábiles desde el día siguiente hábil.",
+      "estado": "Borrador. No enviado.",
+      "url": "https://soluciones.atu.gob.pe/saip_portal",
+      "urlNombre": "Portal SAIP de la ATU",
+      "texto": "SOLICITUD DE ACCESO A LA INFORMACIÓN PÚBLICA\n\nSeñores\nAutoridad de Transporte Urbano para Lima y Callao (ATU)\nFuncionario Responsable de Acceso a la Información Pública\n\nYo, [NOMBRES Y APELLIDOS], identificado/a con [DNI N.° ______], con domicilio en [DIRECCIÓN] y correo electrónico [CORREO], en ejercicio del derecho de acceso a la información pública reconocido en el TUO de la Ley N.° 27806, aprobado por DS N.° 021-2019-JUS, solicito la siguiente información estadística, sin datos personales de los reclamantes:\n\nSobre los reclamos y quejas referidos al servicio del Metropolitano (buses troncales, alimentadores, estaciones y sistema de recaudo), para cada mes desde diciembre de 2024 hasta noviembre de 2026:\n\n1. Número total de reclamos y quejas registrados, desagregado por canal de ingreso: Hoja o Libro de Reclamaciones virtual del Metropolitano, libros físicos en estaciones, Aló ATU, WhatsApp de la ATU, correo electrónico, módulos de atención, mesa de partes y plataforma del Libro de Reclamaciones de entidades públicas de la PCM.\n2. Desagregación por tipo o motivo (por ejemplo: frecuencia o demoras, ventilación, hacinamiento, estado de los buses o asientos, estaciones, recaudo o tarjetas, trato del personal, accesibilidad y otros según la clasificación que use la ATU).\n3. Desagregación por resultado o estado: atendido o fundado, infundado, improcedente, denegado, archivado, pendiente o en trámite, o las categorías equivalentes que use la ATU.\n4. Tiempo promedio de respuesta, en días hábiles, por mes.\n5. Número de reclamos respondidos dentro del plazo legal y fuera de él, por mes.\n6. Si existiera, el número de reclamos derivados a los concesionarios de operación o de recaudo.\n7. Para cada reclamo archivado o denegado en el mismo periodo: la causa o fundamento del archivo o la denegación, clasificado por categorías, y el número de reclamos por cada causa y por mes.\n8. Una muestra de respuestas anonimizadas, por ejemplo 30 respuestas elegidas al azar por año, con los datos personales de los reclamantes tachados.\n9. La política de conservación de las grabaciones de las cámaras de videovigilancia de estaciones y buses del Metropolitano: plazo de almacenamiento, procedimiento y plazo para solicitarlas.\n10. Una aclaración de qué reclamos cuentan los reportes anuales de la ATU, para explicar las diferencias con el tablero de la PCM.\n11. Reclamos y quejas del servicio del Metropolitano, de enero de 2024 a diciembre de 2026, desagregados por mes, por concesionario (el campo «Concesionario» de la Hoja de Reclamaciones del Metropolitano) y por resultado o estado.\n12. Estados financieros auditados anuales y estados financieros trimestrales, de 2015 a 2025, de cada concesionario de buses del COSAC I (Lima Bus Internacional 1 S.A., RUC 20492418952; Lima Vías Express S.A., RUC 20510394918; Perú Masivo S.A., RUC 20492392031; Transvial Lima S.A.C., RUC 20492404901) y del concesionario de la unidad de recaudo (ACS Solutions Perú S.A., hoy Novvan Perú S.A., RUC 20521834642). La cláusula 8.13 del contrato de concesión de buses troncales y alimentadores y la cláusula 8.15 del contrato de concesión de la unidad de recaudo obligan al concesionario a entregar al concedente los estados financieros auditados del ejercicio anterior, dentro de los 90 días de iniciado el año, y los estados financieros de cada trimestre, dentro de los 15 días de terminado el trimestre. La cláusula 20 del contrato de buses pide, además, la comparación de ingresos y costos con los periodos anteriores.\n13. Recaudación anual en soles del Metropolitano, el contrato del fideicomiso de administración, los informes del fiduciario y el reparto de esa recaudación por operador, por los años que obren en poder de la ATU y, en particular, de 2015 a 2025.\n14. Relación de laudos arbitrales de los contratos del Metropolitano, con tribunal, partes, fecha, monto y estado de pago.\n15. Reportes, informes y estadísticas de reclamos que los concesionarios entregan a la ATU por la cláusula 11.4 de los contratos de buses y de recaudo, de 2024 a 2026.\n\nSi alguna parte se deniega por reserva, secreto comercial, secreto tributario u otra excepción, solicito que la denegatoria sea expresa, motivada y con la base legal aplicable. En ese caso apelaré ante el Tribunal de Transparencia y Acceso a la Información Pública.\n\nSolicito que la información se entregue en formato abierto (Excel o CSV), al correo electrónico indicado. Si parte de la información no obra en poder de la ATU, solicito que se me indique y, de ser el caso, se derive conforme a ley. Si la información existiera con otra denominación o agrupación, solicito que se entregue tal como esté registrada.\n\nAtentamente,\n[NOMBRES Y APELLIDOS]\n[DNI]\n[FECHA]"
+    },
+    {
+      "id": "indecopi",
+      "destinatario": "Indecopi",
+      "donde": "Portal de solicitudes de acceso público de Indecopi o su mesa de partes virtual.",
+      "plazo": "10 días hábiles.",
+      "estado": "Borrador. No enviado.",
+      "url": "https://servicio.indecopi.gob.pe/appSACTransparencia/pgw_inicio.seam",
+      "urlNombre": "Indecopi, solicitud de acceso público",
+      "texto": "SOLICITUD DE ACCESO A LA INFORMACIÓN PÚBLICA\n\nSeñores\nInstituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual (Indecopi)\nFuncionario Responsable de Acceso a la Información Pública\n\nYo, [NOMBRES Y APELLIDOS], identificado/a con [DNI N.° ______], con correo electrónico [CORREO], en ejercicio del derecho de acceso a la información pública (TUO de la Ley N.° 27806, DS N.° 021-2019-JUS), solicito, sin datos personales de los consumidores:\n\n1. Número mensual de reclamos presentados mediante Reclama Virtual, conciliaciones y denuncias en materia de protección al consumidor contra la Autoridad de Transporte Urbano para Lima y Callao (ATU) y contra los operadores del Metropolitano (Lima Bus Internacional 1 S.A., Lima Vías Express S.A., Perú Masivo S.A., Transvial Lima S.A.C.) y el concesionario de recaudo ACS Solutions Perú S.A. (RUC 20521834642; también figura como Novvan Perú S.A.), desde diciembre de 2024 hasta noviembre de 2026.\n2. Desagregación por proveedor, por motivo del reclamo y por resultado (acuerdo conciliatorio, sin acuerdo, desistimiento, archivo, fundado, infundado, improcedente u otras categorías que use Indecopi).\n3. Número de casos referidos a la falta de atención de reclamos del Libro de Reclamaciones por parte de dichos proveedores.\n\nSolicito la entrega en formato Excel o CSV al correo indicado.\n\nAtentamente,\n[NOMBRES Y APELLIDOS]\n[FECHA]"
+    }
+  ]
+}

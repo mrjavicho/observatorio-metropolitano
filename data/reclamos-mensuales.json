@@ -1,0 +1,99 @@
+{
+  "fechaCorte": "2026-12-14",
+  "horaCorte": "06:06",
+  "comentario": "Reclamos mensuales registrados por la ATU en la plataforma digital del Libro de Reclamaciones. Diciembre de 2026 llega solo hasta el 14 de diciembre y no se compara como mes cerrado.",
+  "alcance": "Toda la ATU: Metropolitano, corredores y otros servicios. El tablero no permite separar el Metropolitano.",
+  "fuente": {
+    "nombre": "PCM, Tablero de Control de la Gestión de Reclamos (entidad ATU)",
+    "url": "https://www.gob.pe/118032-tablero-de-control-de-la-gestion-de-reclamos"
+  },
+  "fuentePowerBi": {
+    "nombre": "Tablero Power BI del Libro de Reclamaciones digital",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODVlY2I1MjEtMzYxZi00Yjk4LWJlNWItNzM1OGYzOWE1OThjIiwidCI6IjM0YjQ4ZTRlLTI1MTktNDA2MC1hMDllLTViMDVkOTAxYTRkNyJ9"
+  },
+  "meses": [
+    "Ene",
+    "Feb",
+    "Mar",
+    "Abr",
+    "May",
+    "Jun",
+    "Jul",
+    "Ago",
+    "Set",
+    "Oct",
+    "Nov",
+    "Dic"
+  ],
+  "mesesLargos": [
+    "Enero",
+    "Febrero",
+    "Marzo",
+    "Abril",
+    "Mayo",
+    "Junio",
+    "Julio",
+    "Agosto",
+    "Setiembre",
+    "Octubre",
+    "Noviembre",
+    "Diciembre"
+  ],
+  "series": [
+    {
+      "anio": 2024,
+      "valores": [
+        58,
+        27,
+        46,
+        41,
+        53,
+        60,
+        97,
+        83,
+        94,
+        102,
+        101,
+        74
+      ],
+      "diciembreParcial": false
+    },
+    {
+      "anio": 2025,
+      "valores": [
+        82,
+        92,
+        119,
+        129,
+        90,
+        111,
+        113,
+        121,
+        133,
+        127,
+        147,
+        135
+      ],
+      "diciembreParcial": false
+    },
+    {
+      "anio": 2026,
+      "valores": [
+        130,
+        129,
+        249,
+        225,
+        168,
+        198,
+        140,
+        164,
+        179,
+        189,
+        349,
+        208
+      ],
+      "diciembreParcial": true
+    }
+  ],
+  "notaDiciembre": "Diciembre de 2026 es parcial: el corte es el 14 de diciembre a las 06:06."
+}

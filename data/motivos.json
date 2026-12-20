@@ -1,0 +1,52 @@
+{
+  "fechaCorte": "2026-12-14",
+  "comentario": "Motivos marcados en el tablero. Suman más que los reclamos: un reclamo puede tener más de un motivo. Son categorías de atención al ciudadano, no las del servicio del Metropolitano (frecuencia, ventilación, hacinamiento).",
+  "alcance": "Toda la ATU, no solo el Metropolitano.",
+  "fuente": {
+    "nombre": "PCM, Tablero de Control de la Gestión de Reclamos (entidad ATU)",
+    "url": "https://www.gob.pe/118032-tablero-de-control-de-la-gestion-de-reclamos"
+  },
+  "fuentePowerBi": {
+    "nombre": "Tablero Power BI del Libro de Reclamaciones digital",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODVlY2I1MjEtMzYxZi00Yjk4LWJlNWItNzM1OGYzOWE1OThjIiwidCI6IjM0YjQ4ZTRlLTI1MTktNDA2MC1hMDllLTViMDVkOTAxYTRkNyJ9"
+  },
+  "sumaPublicada": 11670,
+  "motivos": [
+    {
+      "nombre": "Trato profesional",
+      "reclamos": 2177
+    },
+    {
+      "nombre": "Procedimiento",
+      "reclamos": 1858
+    },
+    {
+      "nombre": "Otro",
+      "reclamos": 1694
+    },
+    {
+      "nombre": "Tiempo",
+      "reclamos": 1545
+    },
+    {
+      "nombre": "Resultado",
+      "reclamos": 1404
+    },
+    {
+      "nombre": "Información",
+      "reclamos": 1099
+    },
+    {
+      "nombre": "Confianza",
+      "reclamos": 946
+    },
+    {
+      "nombre": "Disponibilidad",
+      "reclamos": 633
+    },
+    {
+      "nombre": "Infraestructura",
+      "reclamos": 314
+    }
+  ]
+}

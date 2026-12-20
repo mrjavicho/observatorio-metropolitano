@@ -1,0 +1,58 @@
+{
+  "fechaCorte": "2026-12-15",
+  "comentario": "Pasajeros movilizados del Metropolitano. El anuario los publica en miles e incluye pases libres. La fuente original que cita el MTC es la ATU. No hay una cifra pública de recaudación anual en soles ni del reparto entre operadores.",
+  "anuario": {
+    "fuenteNombre": "MTC, Anuario Estadístico 2025, cuadros 8.5 a 8.7",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10385630/344726-anuario-estadistico-2025.pdf?v=1785534464",
+    "unidad": "miles de pasajeros",
+    "incluyePasesLibres": true,
+    "anios": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "troncal": [
+      71499,
+      103607,
+      115142,
+      122456,
+      127750
+    ],
+    "alimentadora": [
+      21785,
+      30869,
+      34925,
+      28248,
+      38957
+    ]
+  },
+  "memoria": [
+    {
+      "anio": 2024,
+      "totalMillones": 163.7,
+      "troncalMillones": 122.47,
+      "alimentadorMillones": 41.23,
+      "promedioDiario": 528898,
+      "fuenteNombre": "ATU, Memoria Anual 2024",
+      "url": "https://transparencia.atu.gob.pe/PTE/Memoria/",
+      "nota": "El alimentador de la memoria (41,23 millones) no coincide con el anuario (28 248 miles, es decir 28,248 millones).",
+      "crecimientoTroncal": null
+    },
+    {
+      "anio": 2025,
+      "totalMillones": null,
+      "troncalMillones": 127.7,
+      "alimentadorMillones": null,
+      "promedioDiario": null,
+      "crecimientoTroncal": "4,38 %",
+      "fuenteNombre": "ATU, Memoria Anual 2025",
+      "url": "https://transparencia.atu.gob.pe/PTE/Memoria/",
+      "nota": "La memoria da el troncal y su crecimiento. No trae el alimentador."
+    }
+  ],
+  "recaudacionSoles": "No se encontró una cifra pública de recaudación anual en soles del Metropolitano.",
+  "reparto": "No se encontró el reparto público entre operadores. Los ingresos van a un fideicomiso de administración.",
+  "fideicomisoUrl": "https://www.lawinsider.com/es/contracts/9u2Fr1VQsei"
+}

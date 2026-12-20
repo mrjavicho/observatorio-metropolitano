@@ -1,0 +1,131 @@
+{
+  "fechaCorte": "2026-12-15",
+  "comentario": "Montos publicados sobre la reserva del 4 %, laudos, el excedente que señaló la Contraloría, el subsidio del DU 091-2020 y la adenda estructural. Varios salen de prensa. El pago del laudo de Perú Masivo no está verificado. No hay una cifra pública de recaudación anual en soles.",
+  "devolucionReserva": {
+    "concepto": "Devolución, por la ATU, de la reserva del 4 % para infraestructura a cinco concesionarias. El acuerdo es de 2012.",
+    "montoAnunciado": 33680178.9,
+    "moneda": "PEN",
+    "fecha": "2025-03-31",
+    "fondoRestanteAproximado": 18000000,
+    "notaFondo": "La misma nota dice que quedaban unos S/ 18 millones en el fondo.",
+    "fuente": {
+      "nombre": "Infobae, 31 de marzo de 2025",
+      "url": "https://www.infobae.com/peru/2025/03/31/interminables-colas-personas-apretadas-y-buses-antiguos-en-el-metropolitano-pero-la-atu-destino-mas-de-s33-millones-a-empresas-concesionarias/"
+    },
+    "pagos": [
+      {
+        "empresaId": "lima-vias-express",
+        "monto": 6384500.02,
+        "detalle": null
+      },
+      {
+        "empresaId": "acs-solutions-peru",
+        "monto": 4963018.35,
+        "detalle": null
+      },
+      {
+        "empresaId": "lima-bus-internacional-1",
+        "monto": 6885147.13,
+        "detalle": null
+      },
+      {
+        "empresaId": "transvial-lima",
+        "monto": 7344912.57,
+        "detalle": null
+      },
+      {
+        "empresaId": "peru-masivo",
+        "monto": 8102510.84,
+        "detalle": [
+          1286017.87,
+          22974.19,
+          6793518.78
+        ]
+      }
+    ]
+  },
+  "partidas": [
+    {
+      "id": "laudos-conjunto",
+      "concepto": "Laudos arbitrales de los contratos del Metropolitano, según la ATU ante la Comisión de Transportes del Congreso. No tienen partida presupuestal.",
+      "monto": 800000000,
+      "prefijo": "unos",
+      "aproximado": true,
+      "fecha": "2025-09-11",
+      "fuente": {
+        "nombre": "Infobae, 11 de setiembre de 2025",
+        "url": "https://www.infobae.com/peru/2025/09/11/metropolitano-en-peligro-de-no-continuar-con-servicio-por-laudos-arbitrales-de-s800-millones-atu-afirmo-no-contar-con-presupuesto/"
+      }
+    },
+    {
+      "id": "laudo-peru-masivo",
+      "concepto": "Laudo a favor de Perú Masivo contra la Municipalidad Metropolitana de Lima, por incumplimiento del contrato, más una fórmula de compensación futura.",
+      "monto": 56400000,
+      "prefijo": null,
+      "aproximado": false,
+      "fecha": "2016-03-13",
+      "nota": "El pago no está verificado.",
+      "fuente": {
+        "nombre": "LexLatin, 13 de marzo de 2016",
+        "url": "https://lexlatin.com/noticias/peru-masivo-es-favorecido-en-demanda-contra-municipalidad-metropolitana-de-lima"
+      }
+    },
+    {
+      "id": "laudo-0466",
+      "concepto": "Laudo 0466-2021-CCL. Transvial Lima y Lima Vías Express contra la ATU. Perú Masivo, Lima Bus Internacional 1 y ACS Solutions Perú son partes adicionales. La materia es la fórmula del pasaje (cláusula 12 y anexo 6).",
+      "monto": null,
+      "prefijo": null,
+      "aproximado": false,
+      "fecha": "2023-11-10",
+      "nota": "El laudo parcial del 23 de diciembre de 2022 resuelve objeciones de competencia y suspende una pretensión de Perú Masivo por falta de trato directo. El laudo final del 10 de noviembre de 2023 ordena sustituir el índice «Salario Nominal de Lima Metropolitana» del INEI, que dejó de publicarse en junio de 2010. La interpretación del 27 de diciembre de 2023 aplica el cambio desde junio de 2010. No hay monto en el laudo parcial publicado.",
+      "fuente": {
+        "nombre": "Laudo parcial 0466-2021-CCL, publicado en gob.pe",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/4088809/A-000131-2021-ATU%20Laudo%20Transvial%20Lima%20SAC%20Lima%20Vias%20Express%20SA%20-%20ATU%20%28Cuarto%20Trimestre%2023.12.22%29.pdf?v=1675439870"
+      },
+      "fuenteExtra": {
+        "nombre": "Adenda 13 de ACS, numerales 1.17 y 1.18",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/7875605/6635423-adenda-de-acs-solutions-peru-sa.pdf"
+      }
+    },
+    {
+      "id": "excedente",
+      "concepto": "Excedente por cobro de pasajes de 2010 a 2018 que, según la Contraloría, los operadores no depositaron en el fondo fiduciario.",
+      "monto": 287000000,
+      "prefijo": "más de",
+      "aproximado": true,
+      "fecha": "2019-01-28",
+      "fuente": {
+        "nombre": "Correo, 28 de enero de 2019",
+        "url": "https://diariocorreo.pe/edicion/lima/operadores-metropolitano-no-devolvieron-287-millones-excedente-cobro-pasajes-video-867323/"
+      }
+    },
+    {
+      "id": "subsidio-covid",
+      "concepto": "Subsidio al pasaje del COSAC I por el DU 091-2020. El financiamiento es para la Municipalidad de Lima, que lo transfiere a cada concesionario.",
+      "monto": 13433659,
+      "prefijo": null,
+      "aproximado": false,
+      "fecha": "2020-08-07",
+      "fuente": {
+        "nombre": "Andina, 7 de agosto de 2020",
+        "url": "https://andina.pe/agencia/noticia-gobierno-oficializa-subsidio-s-134-millones-al-metropolitano-809084.aspx"
+      }
+    },
+    {
+      "id": "adenda-estructural",
+      "concepto": "Adenda estructural del Metropolitano. Al 15 de noviembre de 2026 la propuesta está en el MEF con observaciones. Solo un operador firmó la versión enviada el 15 de junio de 2025 y tres no iban a firmar. La ATU espera cerrarla a inicios de 2027. Incluye los laudos arbitrales con la Municipalidad de Lima.",
+      "monto": null,
+      "prefijo": null,
+      "aproximado": false,
+      "fecha": "2026-11-15",
+      "fuente": {
+        "nombre": "Gestión, etapa operativa en 2027",
+        "url": "https://gestion.pe/economia/metropolitano-arrancaria-etapa-operativa-en-2027-que-sucedera-cuando-se-concrete-noticia/"
+      },
+      "fuenteExtra": {
+        "nombre": "ATU, nota sobre la adenda estructural",
+        "url": "https://www.gob.pe/institucion/atu/noticias/1397805-atu-encamina-inicio-formal-de-operaciones-del-metropolitano-con-nueva-adenda-estructural"
+      }
+    }
+  ]
+}

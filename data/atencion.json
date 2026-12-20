@@ -1,0 +1,22 @@
+{
+  "fechaCorte": "2026-12-14",
+  "comentario": "Tiempo de atención de la ATU en el mismo tablero, para todos los años cargados. El promedio nacional que publica el tablero es de 15 días. El 6 de la ATU no está descrito como días hábiles; las rendiciones de cuentas sí hablan de días hábiles y dan otras cifras.",
+  "alcance": "Toda la ATU, no solo el Metropolitano.",
+  "fuente": {
+    "nombre": "PCM, Tablero de Control de la Gestión de Reclamos (entidad ATU)",
+    "url": "https://www.gob.pe/118032-tablero-de-control-de-la-gestion-de-reclamos"
+  },
+  "fuentePowerBi": {
+    "nombre": "Tablero Power BI del Libro de Reclamaciones digital",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODVlY2I1MjEtMzYxZi00Yjk4LWJlNWItNzM1OGYzOWE1OThjIiwidCI6IjM0YjQ4ZTRlLTI1MTktNDA2MC1hMDllLTViMDVkOTAxYTRkNyJ9"
+  },
+  "promedioDias": 6,
+  "minimoDias": 0,
+  "maximoDias": 63,
+  "dentroDePlazo": 7123,
+  "fueraDePlazo": 98,
+  "promedioNacionalDias": 15,
+  "solucionPreviaNo": 93.45,
+  "solucionPreviaSi": 6.55,
+  "comentarioSolucionPrevia": "Porcentajes publicados por el tablero sobre si hubo una solución previa con la entidad. No se recalcularon a partir de conteos, porque el tablero no publica esos conteos."
+}

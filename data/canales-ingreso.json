@@ -1,0 +1,39 @@
+{
+  "fechaCorte": "2026-12-14",
+  "comentario": "Canal por el que ingresó el reclamo al Libro de Reclamaciones digital de la ATU, todos los años del tablero. No incluye la Hoja de Reclamaciones del Metropolitano ni el WhatsApp si no pasaron por esta plataforma.",
+  "alcance": "Toda la ATU, no solo el Metropolitano.",
+  "fuente": {
+    "nombre": "PCM, Tablero de Control de la Gestión de Reclamos (entidad ATU)",
+    "url": "https://www.gob.pe/118032-tablero-de-control-de-la-gestion-de-reclamos"
+  },
+  "fuentePowerBi": {
+    "nombre": "Tablero Power BI del Libro de Reclamaciones digital",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODVlY2I1MjEtMzYxZi00Yjk4LWJlNWItNzM1OGYzOWE1OThjIiwidCI6IjM0YjQ4ZTRlLTI1MTktNDA2MC1hMDllLTViMDVkOTAxYTRkNyJ9"
+  },
+  "canales": [
+    {
+      "nombre": "Sede física",
+      "reclamos": 4524
+    },
+    {
+      "nombre": "Página web",
+      "reclamos": 1119
+    },
+    {
+      "nombre": "Correo",
+      "reclamos": 635
+    },
+    {
+      "nombre": "Teléfono",
+      "reclamos": 625
+    },
+    {
+      "nombre": "Red social",
+      "reclamos": 396
+    },
+    {
+      "nombre": "Chat",
+      "reclamos": 111
+    }
+  ]
+}

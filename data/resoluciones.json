@@ -1,0 +1,330 @@
+{
+  "fechaCorte": "2026-12-14",
+  "comentario": "Resoluciones de Indecopi de 2024 a 2026 sobre el servicio del Metropolitano. Once declaran la denuncia improcedente porque la ATU no es proveedora (criterio de la Resolución 783-2023/SPC). No entran en esas once: 713-2026/ILN-CPC, remitida a la ATU por frecuencia y aforo; 536-2026/CC2, con fondo contra ACS Solutions; y 1953-2025/CC2, infundada por falta de pruebas. La 536 también declara improcedente el extremo contra la ATU. No se publican nombres de personas denunciantes (Ley 29733).",
+  "fuente": {
+    "nombre": "Indecopi, buscador de resoluciones",
+    "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/"
+  },
+  "criterio": {
+    "numero": "783-2023/SPC",
+    "fecha": "2023-03-22",
+    "enunciado": "La Sala considera que la ATU no es proveedora cuando administra el Metropolitano, porque cumple una función pública y no presta un servicio en el mercado bajo el Código de Protección y Defensa del Consumidor."
+  },
+  "resoluciones": [
+    {
+      "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+      "fechaCorte": "2026-12-14",
+      "nota": null,
+      "anio": 2024,
+      "numero": "242-2024/CC2",
+      "fecha": "2024-02-08",
+      "expediente": "1544-2018/CC2",
+      "organo": "Comisión de Protección al Consumidor N.° 2",
+      "entidades": [
+        "ATU (sucesora de Protransporte)"
+      ],
+      "tema": "Puerta del bus cerrada sobre el brazo del usuario y falta de atención",
+      "resultado": "Improcedente",
+      "motivo": "La ATU no tiene legitimidad para obrar pasiva",
+      "enElConteoDeOnce": true,
+      "grupo": "atu-no-es-proveedor",
+      "verificacion": "Texto de la resolución revisado."
+    },
+    {
+      "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+      "fechaCorte": "2026-12-14",
+      "nota": "Fecha tomada de la cita en la Resolución 713-2026/ILN-CPC, no del PDF de la 394.",
+      "anio": 2024,
+      "numero": "394-2024/SPC",
+      "fecha": "2024-02-14",
+      "expediente": null,
+      "organo": "Sala Especializada en Protección al Consumidor",
+      "entidades": [
+        "ATU"
+      ],
+      "tema": "Persona con discapacidad que no pudo abordar en Naranjal y Los Alisos",
+      "resultado": "Improcedente (apelación)",
+      "motivo": "La ATU no es proveedora; nulidad de la sanción previa",
+      "enElConteoDeOnce": true,
+      "grupo": "atu-no-es-proveedor",
+      "verificacion": "El PDF no está en el archivo de textos ni en los metadatos de candidatos. Tema y resultado según el informe de investigación. La Resolución 713-2026/ILN-CPC cita la 394-2024/SPC-INDECOPI junto con la fecha 14 de febrero de 2024."
+    },
+    {
+      "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+      "fechaCorte": "2026-12-14",
+      "nota": null,
+      "anio": 2025,
+      "numero": "523-2025/ILN-CPC",
+      "fecha": "2025-05-30",
+      "expediente": "101-2025/ILN-CPC",
+      "organo": "Comisión de Protección al Consumidor, Sede Lima Norte",
+      "entidades": [
+        "ATU"
+      ],
+      "tema": "Empujones en la ruta A y demora en la atención médica",
+      "resultado": "Improcedente",
+      "motivo": "La ATU no tiene legitimidad para obrar pasiva",
+      "enElConteoDeOnce": true,
+      "grupo": "atu-no-es-proveedor",
+      "verificacion": "Texto de la resolución revisado."
+    },
+    {
+      "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+      "fechaCorte": "2026-12-14",
+      "nota": null,
+      "anio": 2025,
+      "numero": "1109-2025/PS3",
+      "fecha": "2025-06-02",
+      "expediente": "1073-2025/PS3",
+      "organo": "Órgano Resolutivo de Procedimientos Sumarísimos de Protección al Consumidor N.° 3, Sede Lima Sur",
+      "entidades": [
+        "ATU"
+      ],
+      "tema": "No se entregó factura electrónica por una recarga de S/ 50",
+      "resultado": "Improcedente",
+      "motivo": "La ATU no es proveedora",
+      "enElConteoDeOnce": true,
+      "grupo": "atu-no-es-proveedor",
+      "verificacion": "Texto de la resolución revisado."
+    },
+    {
+      "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+      "fechaCorte": "2026-12-14",
+      "nota": null,
+      "anio": 2025,
+      "numero": "600-2025/ILN-CPC",
+      "fecha": "2025-06-20",
+      "expediente": "184-2024/ILN-CPC",
+      "organo": "Comisión de Protección al Consumidor, Sede Lima Norte",
+      "entidades": [
+        "ATU"
+      ],
+      "tema": "Caída en el Expreso 3, falta de auxilio y pedido de grabaciones",
+      "resultado": "Improcedente",
+      "motivo": "La ATU no es proveedora",
+      "enElConteoDeOnce": true,
+      "grupo": "atu-no-es-proveedor",
+      "verificacion": "Texto de la resolución revisado."
+    },
+    {
+      "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+      "fechaCorte": "2026-12-14",
+      "nota": null,
+      "anio": 2025,
+      "numero": "1953-2025/CC2",
+      "fecha": "2025-07-25",
+      "expediente": "307-2016/CC2",
+      "organo": "Comisión de Protección al Consumidor N.° 2",
+      "entidades": [
+        "ATU",
+        "ACS Solutions Perú S.A."
+      ],
+      "tema": "Cobro del pasaje completo con carné de medio pasaje y negativa a entregar el Libro de Reclamaciones",
+      "resultado": "Infundada",
+      "motivo": "Hechos no acreditados; los videos se borraron tras 25 días de almacenamiento",
+      "enElConteoDeOnce": false,
+      "grupo": "fondo-pruebas",
+      "verificacion": "Texto de la resolución revisado. ACS Solutions fue incorporada al procedimiento."
+    },
+    {
+      "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+      "fechaCorte": "2026-12-14",
+      "nota": "El texto repite el expediente 617-2025/CC2-APELACIÓN. El metadato descargado del buscador decía 618-2025/CC2-APE.",
+      "anio": 2025,
+      "numero": "3184-2025/CC2",
+      "fecha": "2025-11-20",
+      "expediente": "617-2025/CC2",
+      "organo": "Comisión de Protección al Consumidor N.° 2 (apelación)",
+      "entidades": [
+        "ATU"
+      ],
+      "tema": "Apelación del caso de la factura por la recarga de S/ 50 (viene de la 1109-2025/PS3)",
+      "resultado": "Confirma la improcedencia",
+      "motivo": "No hay relación de consumo con la ATU",
+      "enElConteoDeOnce": true,
+      "grupo": "atu-no-es-proveedor",
+      "verificacion": "Texto de la resolución revisado."
+    },
+    {
+      "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+      "fechaCorte": "2026-12-14",
+      "nota": null,
+      "anio": 2026,
+      "numero": "536-2026/CC2",
+      "fecha": "2026-02-12",
+      "expediente": "238-2025/CC2",
+      "organo": "Comisión de Protección al Consumidor N.° 2",
+      "entidades": [
+        "ATU",
+        "ACS Solutions Perú S.A."
+      ],
+      "tema": "Máquina de recarga inoperativa y atención en taquilla",
+      "resultado": "Improcedente contra la ATU; infundada contra ACS Solutions",
+      "motivo": "La ATU no tiene legitimidad para obrar pasiva. Contra ACS Solutions, falta de pruebas: las fotos no identifican la estación, la hoja de reclamación se trató como declaración de parte y no se acreditaron las cantidades",
+      "enElConteoDeOnce": false,
+      "grupo": "fondo-pruebas",
+      "verificacion": "Texto de la resolución revisado."
+    },
+    {
+      "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+      "fechaCorte": "2026-12-14",
+      "nota": null,
+      "anio": 2026,
+      "numero": "176-2026/ILN-CPC",
+      "fecha": "2026-02-20",
+      "expediente": "075-2026/ILN-CPC",
+      "organo": "Comisión de Protección al Consumidor, Sede Lima Norte",
+      "entidades": [
+        "ATU"
+      ],
+      "tema": "Caída entre la estación Colmena y el bus, sin atención adecuada",
+      "resultado": "Improcedente",
+      "motivo": "La ATU no tiene legitimidad para obrar pasiva; se remite a la ATU",
+      "enElConteoDeOnce": true,
+      "grupo": "atu-no-es-proveedor",
+      "verificacion": "Texto de la resolución revisado."
+    },
+    {
+      "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+      "fechaCorte": "2026-12-14",
+      "nota": null,
+      "anio": 2026,
+      "numero": "726-2026/CC2",
+      "fecha": "2026-02-26",
+      "expediente": "2971-2025/CC2",
+      "organo": "Comisión de Protección al Consumidor N.° 2",
+      "entidades": [
+        "ATU"
+      ],
+      "tema": "Bus mal estacionado en Javier Prado, caída y reclamo denegado por la ATU",
+      "resultado": "Improcedente",
+      "motivo": "La ATU no tiene legitimidad para obrar pasiva",
+      "enElConteoDeOnce": true,
+      "grupo": "atu-no-es-proveedor",
+      "verificacion": "Texto de la resolución revisado."
+    },
+    {
+      "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+      "fechaCorte": "2026-12-14",
+      "nota": null,
+      "anio": 2026,
+      "numero": "381-2026/ILN-CPC",
+      "fecha": "2026-04-24",
+      "expediente": "460-2026/ILN-CPC",
+      "organo": "Comisión de Protección al Consumidor, Sede Lima Norte",
+      "entidades": [
+        "ATU"
+      ],
+      "tema": "Trato del personal en la fila preferencial de la estación UNI",
+      "resultado": "Improcedente",
+      "motivo": "La ATU no tiene legitimidad para obrar pasiva; se remite a la ATU",
+      "enElConteoDeOnce": true,
+      "grupo": "atu-no-es-proveedor",
+      "verificacion": "Texto de la resolución revisado."
+    },
+    {
+      "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+      "fechaCorte": "2026-12-14",
+      "nota": null,
+      "anio": 2026,
+      "numero": "488-2026/ILN-CPC",
+      "fecha": "2026-05-29",
+      "expediente": "603-2026/ILN-CPC",
+      "organo": "Comisión de Protección al Consumidor, Sede Lima Norte",
+      "entidades": [
+        "ATU"
+      ],
+      "tema": "Accidente en un alimentador del Metropolitano",
+      "resultado": "Improcedente",
+      "motivo": "La ATU no es proveedora; se remite a la ATU",
+      "enElConteoDeOnce": true,
+      "grupo": "atu-no-es-proveedor",
+      "verificacion": "Texto de la resolución revisado."
+    },
+    {
+      "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+      "fechaCorte": "2026-12-14",
+      "nota": null,
+      "anio": 2026,
+      "numero": "713-2026/ILN-CPC",
+      "fecha": "2026-08-07",
+      "expediente": "904-2026/ILN-CPC",
+      "organo": "Comisión de Protección al Consumidor, Sede Lima Norte",
+      "entidades": [
+        "ATU",
+        "Ministerio de Transportes y Comunicaciones",
+        "Lima Bus Internacional 1 S.A.",
+        "Transvial Lima S.A.C.",
+        "Perú Masivo S.A.",
+        "Lima Vías Express S.A."
+      ],
+      "tema": "Frecuencia, colas y hacinamiento",
+      "resultado": "Improcedente; se remite a la ATU",
+      "motivo": "Los hechos son de competencia de la ATU. También se nombró a los operadores, y aun así no hubo pronunciamiento de fondo",
+      "enElConteoDeOnce": false,
+      "grupo": "remitida",
+      "verificacion": "Texto de la resolución revisado."
+    },
+    {
+      "url": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+      "fechaCorte": "2026-12-14",
+      "nota": null,
+      "anio": 2026,
+      "numero": "2504-2026/CC1",
+      "fecha": "2026-08-10",
+      "expediente": "2257-2026/CC1",
+      "organo": "Comisión de Protección al Consumidor N.° 1",
+      "entidades": [
+        "ATU",
+        "Rímac Seguros y Reaseguros S.A.",
+        "Rímac EPS"
+      ],
+      "tema": "Accidente en un vehículo de la concesión de Protransporte y negativa de cobertura del SOAT. El fondo era el seguro",
+      "resultado": "Improcedente contra la ATU",
+      "motivo": "La ATU no tiene legitimidad para obrar pasiva. El extremo del SOAT se derivó a Susalud",
+      "enElConteoDeOnce": true,
+      "grupo": "atu-no-es-proveedor",
+      "verificacion": "Texto de la resolución revisado."
+    }
+  ],
+  "excluidas": [
+    {
+      "numero": "311-2026/PS3",
+      "fecha": "2026-02-27",
+      "motivo": "Embargo coactivo de la ATU sobre una remuneración. No trata del servicio del Metropolitano."
+    },
+    {
+      "numero": "1883-2026/CC2",
+      "fecha": "2026-05-28",
+      "motivo": "Papeleta por un servicio de transporte en la plataforma Uber. No trata del Metropolitano."
+    }
+  ],
+  "otrasExcluidas": "El archivo de metadatos incluye otras resoluciones ajenas al Metropolitano: transporte interprovincial, servicios funerarios, un proyecto inmobiliario y un banco. No se publican.",
+  "patron": "El patrón de rechazo ante Indecopi es la entidad equivocada o la falta de competencia, no la falta de pruebas. La falta de pruebas aparece cuando el órgano entra al fondo contra un operador.",
+  "lecciones": [
+    {
+      "titulo": "La calidad del servicio se reclama ante la ATU",
+      "texto": "Frecuencia, aire, espacio, asientos, estaciones y protocolos van a la Hoja de Reclamaciones del Metropolitano, al libro físico o al Libro de Reclamaciones de entidades públicas. No a Indecopi contra la ATU."
+    },
+    {
+      "titulo": "Indecopi, solo contra operadores",
+      "texto": "Tiene sentido contra quien presta el servicio como proveedor, por ejemplo ACS Solutions Perú S.A. en tarjeta, saldo o recarga. Nombrar también a los operadores no basta: en la 713-2026/ILN-CPC se les incluyó y el caso de frecuencia y aforo igual se remitió a la ATU."
+    },
+    {
+      "titulo": "La evidencia tiene que mostrar estación, fecha y hora",
+      "texto": "En la 536-2026/CC2 las fotos no identificaban la estación. Conviene que la imagen muestre la estación o la ruta, la fecha y la hora, y guardar capturas del saldo, del historial de la tarjeta y los montos exactos."
+    },
+    {
+      "titulo": "Pedir las cámaras antes de 25 días",
+      "texto": "En la 1953-2025/CC2 el almacenamiento de los videos era de 25 días y, pasado ese plazo, se habían borrado. Hay que pedir las grabaciones dentro de ese plazo. La política vigente se confirma con la solicitud de información."
+    },
+    {
+      "titulo": "Guardar la hoja completa y la respuesta",
+      "texto": "La hoja de reclamación, sola, se trató como declaración de parte. Conservar la hoja completa, el cargo y la respuesta de la ATU."
+    },
+    {
+      "titulo": "Citar la norma del servicio",
+      "texto": "Ordenanza 873, artículo 6 de la Ley 30900 y los contratos de concesión. Los niveles de servicio exigidos en esos contratos no están verificados."
+    }
+  ]
+}

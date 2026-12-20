@@ -1,0 +1,58 @@
+{
+  "fechaCorte": "2026-12-14",
+  "comentario": "Las fuentes no coinciden y ninguna explica la diferencia. Puede deberse al alcance, a los canales contados o a la fecha de corte. La solicitud de acceso a la información pide a la ATU que aclare qué cuenta cada reporte. La memoria 2024 no da el número de reclamos: dice que son el 1 % de las acciones de atención, y el informe lo aproxima a unos 3 200.",
+  "filas": [
+    {
+      "periodo": "2024",
+      "celdas": [
+        {
+          "fuente": "PCM, tablero del Libro de Reclamaciones",
+          "dato": "836 reclamos registrados en la plataforma digital.",
+          "reclamos": 836,
+          "url": "https://www.gob.pe/118032-tablero-de-control-de-la-gestion-de-reclamos",
+          "notaEnlace": null
+        },
+        {
+          "fuente": "ATU, rendición de cuentas de titulares, periodo anual 2024",
+          "dato": "356 reclamos presentados; 53 denegados; 8 aceptados; tiempo promedio 4 días hábiles.",
+          "reclamos": 356,
+          "url": "https://cdn.www.gob.pe/uploads/document/file/7855606/6621682-informe-de-rendicion-de-cuentas-de-titulares-por-periodo-anual-ano-2024.pdf",
+          "notaEnlace": null
+        },
+        {
+          "fuente": "ATU, Memoria anual 2024",
+          "dato": "Reclamos y denuncias: 1 % de 320 450 acciones de atención, unos 3 200 (aproximado).",
+          "reclamos": null,
+          "url": "https://transparencia.atu.gob.pe/PTE/Memoria/",
+          "notaEnlace": "El informe no cita un PDF directo de la memoria. El enlace es el portal de memorias y rendiciones de la ATU."
+        }
+      ]
+    },
+    {
+      "periodo": "2025",
+      "celdas": [
+        {
+          "fuente": "PCM, tablero del Libro de Reclamaciones",
+          "dato": "1 399 reclamos registrados en la plataforma digital.",
+          "reclamos": 1399,
+          "url": "https://www.gob.pe/118032-tablero-de-control-de-la-gestion-de-reclamos",
+          "notaEnlace": null
+        },
+        {
+          "fuente": "ATU, rendición de cuentas de titulares, periodo anual 2025",
+          "dato": "286 reclamos presentados; 10 denegados; 1 aceptado; tiempo promedio 9 días hábiles.",
+          "reclamos": 286,
+          "url": "https://transparencia.atu.gob.pe/PTE/Memoria/",
+          "notaEnlace": "El informe no cita un PDF directo de la rendición 2025. El enlace es el portal de memorias y rendiciones de la ATU."
+        },
+        {
+          "fuente": "ATU, Memoria anual 2025",
+          "dato": "2 178 atenciones clasificadas como reclamos y denuncias, dentro de 539 584 acciones de atención al ciudadano.",
+          "reclamos": 2178,
+          "url": "https://transparencia.atu.gob.pe/PTE/Memoria/",
+          "notaEnlace": "El informe no cita un PDF directo de la memoria 2025. El enlace es el portal de memorias y rendiciones de la ATU."
+        }
+      ]
+    }
+  ]
+}

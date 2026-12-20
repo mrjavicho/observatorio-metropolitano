@@ -1,0 +1,75 @@
+{
+  "fechaCorte": "2026-12-14",
+  "comentario": "El tablero usa aceptado, archivado y denegado. No usa fundado, infundado ni improcedente, y no explica qué significa archivado. Los 168 nuevos y los 21 en espera del corte aparecen en el desglose de 2026.",
+  "alcance": "Toda la ATU, no solo el Metropolitano.",
+  "fuente": {
+    "nombre": "PCM, Tablero de Control de la Gestión de Reclamos (entidad ATU)",
+    "url": "https://www.gob.pe/118032-tablero-de-control-de-la-gestion-de-reclamos"
+  },
+  "fuentePowerBi": {
+    "nombre": "Tablero Power BI del Libro de Reclamaciones digital",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODVlY2I1MjEtMzYxZi00Yjk4LWJlNWItNzM1OGYzOWE1OThjIiwidCI6IjM0YjQ4ZTRlLTI1MTktNDA2MC1hMDllLTViMDVkOTAxYTRkNyJ9"
+  },
+  "notaArchivado": "Conviene preguntar en la solicitud de acceso a la información qué cuenta la ATU como archivado.",
+  "finalizados": {
+    "aceptado": 251,
+    "archivado": 6112,
+    "denegado": 858
+  },
+  "abiertos": {
+    "nuevos": 168,
+    "enEspera": 21
+  },
+  "porAnio": [
+    {
+      "anio": 2025,
+      "registrados": 1399,
+      "aceptado": 37,
+      "archivado": 1243,
+      "denegado": 119,
+      "nuevos": 0,
+      "enEspera": 0
+    },
+    {
+      "anio": 2026,
+      "registrados": 2328,
+      "aceptado": 46,
+      "archivado": 1829,
+      "denegado": 264,
+      "nuevos": 168,
+      "enEspera": 21
+    }
+  ],
+  "indicadores": [
+    {
+      "id": "ritmo",
+      "indicador": "Reclamos registrados por mes",
+      "impacto": "Un aumento sostenido frente al mismo mes del año anterior."
+    },
+    {
+      "id": "aceptados",
+      "indicador": "Aceptados",
+      "impacto": "Una mayor proporción de reclamos aceptados."
+    },
+    {
+      "id": "archivados",
+      "indicador": "Archivados",
+      "impacto": "Una menor proporción de archivados, sabiendo primero qué significa esa categoría."
+    },
+    {
+      "id": "denegados",
+      "indicador": "Denegados",
+      "impacto": "Seguimiento de los rechazados y de sus motivos."
+    },
+    {
+      "id": "pendientes",
+      "indicador": "Pendientes",
+      "impacto": "Menos reclamos sin cerrar."
+    },
+    {
+      "id": "tiempo",
+      "indicador": "Tiempo promedio de atención",
+      "impacto": "Mantener o reducir el tiempo y vigilar las respuestas fuera de plazo."
+    }
+  ]
+}

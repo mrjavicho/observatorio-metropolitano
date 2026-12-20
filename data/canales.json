@@ -1,0 +1,186 @@
+{
+  "fechaCorte": "2026-12-14",
+  "comentario": "Canales vigentes según el informe de investigación. El plazo de la Hoja de Reclamaciones del Metropolitano no está verificado: la ficha de campos sale de una copia archivada de enero de 2024.",
+  "actores": [
+    {
+      "entidad": "ATU",
+      "rol": "Autoridad del transporte urbano de Lima y Callao (Ley 30900). Absorbió a Protransporte. Regula, supervisa y fiscaliza el Metropolitano y recibe quejas, reclamos, consultas y sugerencias."
+    },
+    {
+      "entidad": "Operadores de buses",
+      "rol": "Lima Bus Internacional 1 S.A., Lima Vías Express S.A., Perú Masivo S.A. y Transvial Lima S.A.C., según la ficha de Wikipedia citada en el informe. La hoja del Metropolitano tiene un campo de concesionario. No se encontró un canal de reclamo propio de cada operador."
+    },
+    {
+      "entidad": "ACS Solutions Perú S.A.",
+      "rol": "Concesionario de la unidad de recaudo del COSAC I, según la RPE 059-2025-ATU/PE. Relevante para tarjeta, saldo o recarga."
+    },
+    {
+      "entidad": "Indecopi",
+      "rol": "Protección al consumidor. En estos casos declara improcedente la denuncia contra la ATU. Puede servir contra un operador, como ACS Solutions, si hay pruebas."
+    },
+    {
+      "entidad": "Defensoría del Pueblo",
+      "rol": "Quejas cuando una entidad pública no responde o el problema es sistémico."
+    },
+    {
+      "entidad": "SUTRAN",
+      "rol": "No se encontró competencia sobre el Metropolitano. La fiscalización del transporte urbano de Lima y Callao corresponde a la ATU. No verificado en detalle."
+    }
+  ],
+  "canales": [
+    {
+      "nombre": "Hoja de Reclamaciones virtual del Metropolitano",
+      "pide": "Documento de identidad, contacto, tipo (reclamo o queja), fecha y hora, servicio, paradero, tarjeta, placa o bus, concesionario, detalle y pedido de hasta 400 caracteres cada uno, adjuntos y captcha. Plazo de respuesta no verificado en fuente oficial.",
+      "seguimiento": "Permite imprimir la reclamación. El seguimiento en línea no está verificado.",
+      "url": "https://portal.atu.gob.pe/QR/",
+      "urlNombre": "Portal QR de la ATU, que enlaza la hoja"
+    },
+    {
+      "nombre": "Libros físicos en estaciones",
+      "pide": "En la entrada de las estaciones. Módulos en el norte y el sur de la Estación Central, de lunes a sábado de 8:30 a. m. a 7:00 p. m. (ATU, 2024). Pedir copia.",
+      "seguimiento": "La copia de la hoja sirve de cargo.",
+      "url": "https://www.gob.pe/institucion/atu/noticias/1054706",
+      "urlNombre": "ATU, canales de atención del Metropolitano (noviembre de 2024)"
+    },
+    {
+      "nombre": "Libro de Reclamaciones de entidades públicas (PCM)",
+      "pide": "En línea, con la ATU como entidad. La fecha del hecho solo admite unos 30 días hacia atrás. Respuesta en máximo 30 días hábiles (DS 007-2020-PCM).",
+      "seguimiento": "Sí: por código o por documento. El código llega por correo o celular.",
+      "url": "https://reclamos.servicios.gob.pe/?institution_id=27",
+      "urlNombre": "Libro de Reclamaciones, entidad ATU"
+    },
+    {
+      "nombre": "Aló ATU",
+      "pide": "(01) 203-9000, opción 1. Lunes a sábado de 7 a. m. a 7 p. m.; domingos y feriados de 8 a. m. a 4 p. m.",
+      "seguimiento": "No está verificado si entrega un código.",
+      "url": "https://www.gob.pe/institucion/atu/contacto-y-numeros-de-emergencias",
+      "urlNombre": "ATU, contacto y teléfonos"
+    },
+    {
+      "nombre": "WhatsApp de la ATU",
+      "pide": "945 838 534 y 965 845 666.",
+      "seguimiento": "No verificado.",
+      "url": "https://www.gob.pe/institucion/atu/contacto-y-numeros-de-emergencias",
+      "urlNombre": "ATU, contacto y teléfonos"
+    },
+    {
+      "nombre": "Correo de la ATU",
+      "pide": "atencionalciudadano@atu.gob.pe, para consultas.",
+      "seguimiento": "El hilo del correo.",
+      "url": "https://www.gob.pe/institucion/atu/contacto-y-numeros-de-emergencias",
+      "urlNombre": "ATU, contacto y teléfonos"
+    },
+    {
+      "nombre": "Portal del Ciudadano de la ATU",
+      "pide": "Mesa de partes virtual. Cuenta con correo. Solo PDF, máximo 6 MB por archivo y 10 archivos, páginas firmadas y foliadas. Disponible 24 horas (TUO de la Ley 27444, art. 117). Plazo general: 30 días hábiles, salvo norma especial.",
+      "seguimiento": "Número de ingreso u hoja de trámite en el cargo.",
+      "url": "https://www.gob.pe/12413-acceder-a-la-mesa-de-partes-virtual-de-la-atu",
+      "urlNombre": "ATU, mesa de partes virtual"
+    },
+    {
+      "nombre": "Indecopi, Reclama Virtual",
+      "pide": "Gratuito. Área de transporte, descripción, pruebas, RUC del reclamado y datos de quien reclama. Útil contra un operador, no contra la ATU.",
+      "seguimiento": "Número de reclamo. Si no atienden el Libro de Reclamaciones: sacreclamo@indecopi.gob.pe, con copia de la hoja.",
+      "url": "https://www.gob.pe/10430-reclamar-de-forma-virtual",
+      "urlNombre": "Indecopi, Reclama Virtual"
+    },
+    {
+      "nombre": "Defensoría del Pueblo",
+      "pide": "En línea, consulta@defensoria.gob.pe, teléfono 0800 15170 o presencial. Queja: hasta 120 días hábiles desde la admisión. Petitorio: 20 días hábiles.",
+      "seguimiento": "Código de expediente.",
+      "url": "https://www.gob.pe/10179-presentar-queja-ante-la-defensoria-del-pueblo",
+      "urlNombre": "Defensoría del Pueblo, presentar queja"
+    },
+    {
+      "nombre": "Redes de la ATU y del Metropolitano",
+      "pide": "Visibles, pero no son un registro formal con plazo. Cuentas enlazadas desde el portal QR: @ATU_GobPeru en X, ATU.GobPeru en Facebook, atu.gobperu en Instagram y @atuperu en TikTok.",
+      "seguimiento": "Sin código formal.",
+      "url": "https://portal.atu.gob.pe/QR/",
+      "urlNombre": "Portal QR de la ATU"
+    },
+    {
+      "nombre": "Acceso a la información pública",
+      "pide": "Solicitud a la ATU (Ley 27806). Respuesta en hasta 10 días hábiles. Una prórroga excepcional debe comunicarse.",
+      "seguimiento": "Cargo de la solicitud.",
+      "url": "https://www.gob.pe/es/20399-solicitar-acceso-a-la-informacion-publica",
+      "urlNombre": "gob.pe, solicitar acceso a la información pública"
+    }
+  ],
+  "plazos": [
+    {
+      "nombre": "Libro de Reclamaciones de consumo",
+      "plazo": "15 días hábiles improrrogables para quejas y reclamos (Ley 31435, que modificó el art. 24 del Código del Consumidor).",
+      "url": "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31435-TXM.pdf",
+      "urlNombre": "Ley 31435",
+      "verificado": true,
+      "nota": "Una guía no oficial menciona una suspensión de hasta 5 días hábiles si se ofrece una solución no presencial. No está verificado en la norma."
+    },
+    {
+      "nombre": "Libro de Reclamaciones de entidades públicas",
+      "plazo": "30 días hábiles desde el día siguiente al registro (DS 007-2020-PCM, art. 14).",
+      "url": "https://www.sunat.gob.pe/institucional/contactenos/libroReclamaciones/normas/ds007-2020-PCM.pdf",
+      "urlNombre": "DS 007-2020-PCM",
+      "verificado": true,
+      "nota": null
+    },
+    {
+      "nombre": "Hoja de Reclamaciones del Metropolitano",
+      "plazo": "No verificado. Puede ser el plazo de consumo (15 días hábiles) o el de entidades públicas (30 días hábiles).",
+      "url": "https://web.archive.org/web/2024/https://www.metropolitano.gob.pe/atencion-al-usuario/hoja-de-reclamaciones/",
+      "urlNombre": "Copia archivada de la hoja, enero de 2024",
+      "verificado": false,
+      "nota": "De este plazo depende el cálculo de vencimientos. Conviene confirmarlo con un reclamo de prueba o con la ATU."
+    },
+    {
+      "nombre": "Acceso a la información pública",
+      "plazo": "10 días hábiles. Una prórroga excepcional debe comunicarse.",
+      "url": "https://cdn.www.gob.pe/uploads/document/file/9503343/7779376-tuo-de-ley-de-transparencia-y-acceso-a-la-informacion-publica-y-su-reglamento.pdf",
+      "urlNombre": "TUO de la Ley 27806 y su reglamento",
+      "verificado": true,
+      "nota": null
+    },
+    {
+      "nombre": "Procedimiento administrativo general",
+      "plazo": "30 días hábiles, salvo norma especial (TUO de la Ley 27444).",
+      "url": "https://cdn.www.gob.pe/uploads/document/file/10399631/8441836-tuo-ley-27444-ley-procedimiento-administrativo-general-julio-2026-ok.pdf",
+      "urlNombre": "TUO de la Ley 27444 (julio de 2026)",
+      "verificado": true,
+      "nota": null
+    },
+    {
+      "nombre": "Defensoría del Pueblo",
+      "plazo": "Queja: hasta 120 días hábiles desde su admisión. Petitorio: 20 días hábiles.",
+      "url": "https://www.gob.pe/10179-presentar-queja-ante-la-defensoria-del-pueblo",
+      "urlNombre": "Defensoría del Pueblo",
+      "verificado": true,
+      "nota": null
+    }
+  ],
+  "enrutamiento": [
+    {
+      "incidencia": "Frecuencia, aire, espacio, asientos, buses",
+      "canal": "Hoja de Reclamaciones del Metropolitano o libro físico (ATU)",
+      "siNoHayRespuesta": "Defensoría del Pueblo, petición del colectivo o acceso a la información. No Indecopi contra la ATU."
+    },
+    {
+      "incidencia": "Estaciones, protocolos, atención",
+      "canal": "Hoja del Metropolitano o Libro de entidades públicas dirigido a la ATU",
+      "siNoHayRespuesta": "Defensoría del Pueblo."
+    },
+    {
+      "incidencia": "Tarjeta, saldo, recarga",
+      "canal": "Hoja del Metropolitano (tiene campo de tarjeta) o Aló ATU",
+      "siNoHayRespuesta": "Indecopi contra ACS Solutions, con montos, saldo e historial."
+    },
+    {
+      "incidencia": "Problema recurrente o sistémico",
+      "canal": "Petición o denuncia del colectivo por el Portal del Ciudadano de la ATU",
+      "siNoHayRespuesta": "Defensoría y acceso a la información."
+    },
+    {
+      "incidencia": "Acoso, robo o agresión",
+      "canal": "Emergencias (PNP) y protocolo de acoso de la ATU",
+      "siNoHayRespuesta": "Reclamo adicional si faltó la atención. No se publica sin revisión especial ni sin consentimiento de la persona afectada."
+    }
+  ]
+}

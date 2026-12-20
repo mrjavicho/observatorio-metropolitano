@@ -1,0 +1,45 @@
+{
+  "fechaCorte": "2026-12-14",
+  "comentario": "Totales anuales publicados en el tablero. 2024, 2025 y 2026 coinciden con la suma de los meses. 2021, 2022 y 2023 no tienen desglose mensual en el informe. 2026 está incompleto.",
+  "alcance": "Toda la ATU, no solo el Metropolitano.",
+  "fuente": {
+    "nombre": "PCM, Tablero de Control de la Gestión de Reclamos (entidad ATU)",
+    "url": "https://www.gob.pe/118032-tablero-de-control-de-la-gestion-de-reclamos"
+  },
+  "fuentePowerBi": {
+    "nombre": "Tablero Power BI del Libro de Reclamaciones digital",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODVlY2I1MjEtMzYxZi00Yjk4LWJlNWItNzM1OGYzOWE1OThjIiwidCI6IjM0YjQ4ZTRlLTI1MTktNDA2MC1hMDllLTViMDVkOTAxYTRkNyJ9"
+  },
+  "serie": [
+    {
+      "anio": 2021,
+      "reclamos": 742,
+      "parcial": false
+    },
+    {
+      "anio": 2022,
+      "reclamos": 1262,
+      "parcial": false
+    },
+    {
+      "anio": 2023,
+      "reclamos": 843,
+      "parcial": false
+    },
+    {
+      "anio": 2024,
+      "reclamos": 836,
+      "parcial": false
+    },
+    {
+      "anio": 2025,
+      "reclamos": 1399,
+      "parcial": false
+    },
+    {
+      "anio": 2026,
+      "reclamos": 2328,
+      "parcial": true
+    }
+  ]
+}

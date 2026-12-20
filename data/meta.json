@@ -1,0 +1,11 @@
+{
+  "nombre": "Reclamos del Metropolitano",
+  "colectivo": "Colectivo ciudadano de usuarios del Metropolitano de Lima",
+  "descripcion": "Tablero público con los hallazgos de investigación sobre reclamos del Metropolitano y de la ATU.",
+  "fechaCorte": "2026-12-14",
+  "fechaCorteTexto": "lunes 14 de diciembre de 2026",
+  "horaCorte": "06:06",
+  "alcance": "Las series del tablero de la PCM cubren toda la ATU. No se pueden separar por Metropolitano.",
+  "reglaPublicacion": "Primero se registra el caso, luego se publica.",
+  "comentario": "Corte del tablero de la PCM para la ATU. Diciembre de 2026 está incompleto. El sitio no vuelve a consultar las fuentes al abrirse: lee estos archivos."
+}

@@ -1,0 +1,100 @@
+{
+  "fechaCorte": "2026-12-14",
+  "comentario": "Búsqueda en el buscador de resoluciones de Indecopi por razón social y por RUC, años 2024, 2025 y 2026, en Protección al Consumidor y en el Tribunal, y también sin filtro de año. No aparecieron resoluciones nuevas frente a las 14 ya revisadas. Las únicas de ese periodo contra operadores siguen siendo la 536-2026/CC2 y la 713-2026/ILN-CPC. «Mira a quién le compras» no se consultó.",
+  "buscador": "https://jurisprudencia.indecopi.gob.pe/buscadorResoluciones/",
+  "contraOperadores": [
+    {
+      "numero": "536-2026/CC2",
+      "fecha": "2026-02-12",
+      "empresa": "ACS Solutions Perú S.A.",
+      "resultado": "Infundada contra ACS. Improcedente contra la ATU.",
+      "motivo": "Contra ACS no quedó acreditado el hecho: las fotos no identifican la estación y no se acreditaron las cantidades."
+    },
+    {
+      "numero": "713-2026/ILN-CPC",
+      "fecha": "2026-08-07",
+      "empresa": "Los cuatro operadores de buses, además de la ATU y el MTC",
+      "resultado": "Improcedente. El expediente se remite a la ATU.",
+      "motivo": "Frecuencia, demoras y aforo son competencia de la ATU. No se analizó si los operadores son proveedores."
+    }
+  ],
+  "nuevas": [],
+  "antecedentes": [
+    {
+      "numero": "2331-2015/CC2",
+      "nota": "Protransporte y Lima Bus Internacional 1. Sumilla: fundada."
+    },
+    {
+      "numero": "1323-2017/CC2",
+      "nota": "Protransporte y ACS Solutions Perú. Sumilla: fundada."
+    },
+    {
+      "numero": "3556-2017/SPC",
+      "nota": "Tribunal: Protransporte y ACS Solutions Perú."
+    },
+    {
+      "numero": "630-2018/SPC",
+      "nota": "Tribunal: Protransporte y ACS Solutions Perú."
+    },
+    {
+      "numero": "1054-2018/SPC",
+      "nota": "Tribunal: Protransporte y ACS Solutions Perú."
+    },
+    {
+      "numero": "278-2018/PS1",
+      "nota": "Protransporte y Lima Bus Internacional 1. Idoneidad."
+    },
+    {
+      "numero": "862-2018/PS1",
+      "nota": "Protransporte y Lima Bus Internacional 1."
+    },
+    {
+      "numero": "2235-2018/CC2",
+      "nota": "Protransporte y Lima Bus Internacional 1. Nulidad."
+    },
+    {
+      "numero": "3598-2018/PS1",
+      "nota": "Protransporte y Transvial Lima."
+    },
+    {
+      "numero": "4047-2018/PS1",
+      "nota": "ACS Solutions Perú y Protransporte."
+    },
+    {
+      "numero": "333-2022/CC2",
+      "nota": "Protransporte, con Transvial y ACS en el caso."
+    },
+    {
+      "numero": "2262-2022/CC2",
+      "nota": "Protransporte y Lima Bus Internacional 1. Idoneidad."
+    },
+    {
+      "numero": "783-2023/SPC",
+      "nota": "Tribunal: ATU (antes Protransporte), Transvial Lima y ACS. Nulidad parcial. Es el criterio de que la ATU no es proveedora."
+    },
+    {
+      "numero": "1520-2023/SPC",
+      "nota": "Tribunal, el mismo caso: nulidad improcedente."
+    },
+    {
+      "numero": "3000-2023/SPC",
+      "nota": "Tribunal: ATU (antes Protransporte) y Lima Bus Internacional 1. Nulidad parcial."
+    }
+  ],
+  "notaAntecedentes": "Son 15 resoluciones anteriores a 2024. En esta revisión no se leyó el texto: solo el número, las partes y la sumilla del buscador. Muestran que antes Indecopi sí entraba al fondo contra operadores y contra Protransporte, a veces con resultado fundado.",
+  "falsosPositivos": "Las búsquedas con nombres parciales devolvieron casos ajenos: «ACS» coincide con apellidos, «Lima Bus Internacional» con empresas interprovinciales y «Metropolitano» con el Sistema Metropolitano de la Solidaridad y con la Municipalidad Metropolitana. Se descartaron.",
+  "mira": {
+    "consultado": false,
+    "url": "https://enlinea.indecopi.gob.pe/miraaquienlecompras/#/inicio",
+    "paginaGob": "https://www.gob.pe/institucion/indecopi/pages/10285-buscar-empresas-sancionadas-por-indecopi",
+    "motivo": "La página es una aplicación web. Su servicio de datos respondió 401 sin sesión. Hace falta un navegador. No se vio captcha y no se consultó.",
+    "queMuestra": "Sanciones firmes de los últimos cuatro años de toda la empresa, con materia, hecho, resolución y multa en UIT. No separa si el caso fue del Metropolitano.",
+    "rucs": [
+      "20521834642",
+      "20492418952",
+      "20510394918",
+      "20492392031",
+      "20492404901"
+    ]
+  }
+}
