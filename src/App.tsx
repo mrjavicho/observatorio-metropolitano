@@ -59,6 +59,36 @@ export function App() {
 
       <main id="contenido" className="pagina">
         <section className="hero" aria-labelledby="titulo">
+          <div className="hero-letrero">
+            <p className="ojo">Reclamos del Metropolitano · Lima</p>
+            <p className="hero-cifra">{num(total2026)}</p>
+            <p className="hero-glosa">reclamos en 2026, hasta el 14 de diciembre</p>
+            <div className="kpis-letrero">
+              <article>
+                <p className="kpi-cifra kpi-sube">{pct(variacion(total2025, total2024), 0)}</p>
+                <p>en 2025 respecto de 2024 ({num(total2024)} → {num(total2025)})</p>
+              </article>
+              <article>
+                <p className="kpi-cifra kpi-sube">{pct(variacion(total2026, total2025), 0)}</p>
+                <p>en 2026 respecto de 2025, con diciembre parcial</p>
+              </article>
+              <article>
+                <p className="kpi-cifra kpi-bajo">{parte(finalizados.aceptado, totalFinalizados)}</p>
+                <p>aceptados entre los finalizados ({num(finalizados.aceptado)} de {num(totalFinalizados)})</p>
+              </article>
+              <article>
+                <p className="kpi-cifra">{num(atencion.promedioDias)} días</p>
+                <p>tiempo medio de atención en la ATU, todos los años del tablero</p>
+              </article>
+              <article>
+                <p className="kpi-cifra kpi-bajo">
+                  {num(encuesta.muyMala)}/{num(encuesta.respuestas)}
+                </p>
+                <p>califican la respuesta como «Muy mala». La otra respuesta es «Mala»</p>
+              </article>
+            </div>
+          </div>
+          <div className="hero-texto">
           <p className="ojo">Tablero público · datos al {meta.fechaCorteTexto}</p>
           <h1 id="titulo">Los reclamos suben. Casi ninguno se acepta. Indecopi no entra si la denunciada es la ATU.</h1>
           <p className="hero-lead">
@@ -75,33 +105,6 @@ export function App() {
               está incompleto.
             </p>
           </aside>
-          <div className="kpis">
-            <article>
-              <p className="kpi-cifra">{num(total2026)}</p>
-              <p>reclamos en 2026, hasta el 14 de diciembre</p>
-            </article>
-            <article>
-              <p className="kpi-cifra kpi-sube">{pct(variacion(total2025, total2024), 0)}</p>
-              <p>en 2025 respecto de 2024 ({num(total2024)} → {num(total2025)})</p>
-            </article>
-            <article>
-              <p className="kpi-cifra kpi-sube">{pct(variacion(total2026, total2025), 0)}</p>
-              <p>en 2026 respecto de 2025, con diciembre parcial</p>
-            </article>
-            <article>
-              <p className="kpi-cifra kpi-bajo">{parte(finalizados.aceptado, totalFinalizados)}</p>
-              <p>aceptados entre los finalizados ({num(finalizados.aceptado)} de {num(totalFinalizados)})</p>
-            </article>
-            <article>
-              <p className="kpi-cifra">{num(atencion.promedioDias)} días</p>
-              <p>tiempo medio de atención en la ATU, todos los años del tablero</p>
-            </article>
-            <article>
-              <p className="kpi-cifra kpi-bajo">
-                {num(encuesta.muyMala)}/{num(encuesta.respuestas)}
-              </p>
-              <p>califican la respuesta como «Muy mala». La otra respuesta es «Mala»</p>
-            </article>
           </div>
         </section>
 

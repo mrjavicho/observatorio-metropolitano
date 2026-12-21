@@ -5,10 +5,10 @@ import { dineroPublico, finanzasOperadores, indecopiOperadores, operadores, pasa
 import { fechaLarga, num, soles } from "../format";
 
 const COLORES_ANIO: Record<number, string> = {
-  2011: "#6b645b",
-  2012: "#c05621",
-  2013: "#1d4e68",
-  2014: "#0f6a4a",
+  2011: "#a39e96",
+  2012: "#8a4b12",
+  2013: "#4a453e",
+  2014: "#161410",
 };
 
 const METRICAS = [
@@ -318,19 +318,19 @@ export function Operadores() {
             grupo: String(anio),
             serie: "troncal",
             valor: pasajeros.anuario.troncal[indice],
-            color: "#0f6a4a",
+            color: "#161410",
           },
           {
             grupo: String(anio),
             serie: "alimentadora",
             valor: pasajeros.anuario.alimentadora[indice],
-            color: "#c05621",
+            color: "#8a4b12",
           },
         ])}
         grupos={pasajeros.anuario.anios.map((anio) => ({ id: String(anio), etiqueta: String(anio) }))}
         leyenda={[
-          { serie: "troncal", etiqueta: "Troncal", color: "#0f6a4a" },
-          { serie: "alimentadora", etiqueta: "Alimentadora", color: "#c05621" },
+          { serie: "troncal", etiqueta: "Troncal", color: "#161410" },
+          { serie: "alimentadora", etiqueta: "Alimentadora", color: "#8a4b12" },
         ]}
         titulo="Pasajeros del Metropolitano, troncal y alimentadora, 2021 a 2025, en miles según el Anuario Estadístico 2025 del MTC. La tabla convierte a millones."
         formatearEje={(valor) => num(valor / 1000, 0)}

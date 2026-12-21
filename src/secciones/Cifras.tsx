@@ -16,9 +16,9 @@ import { num, parte, pct, suma, variacion } from "../format";
 
 const CORTE = `${meta.fechaCorteTexto}, ${meta.horaCorte}`;
 const COLORES: Record<number, string> = {
-  2024: "#6b645b",
-  2025: "#c05621",
-  2026: "#0f6a4a",
+  2024: "#a39e96",
+  2025: "#8a4b12",
+  2026: "#161410",
 };
 
 const s2024 = serieDe(2024);
@@ -167,7 +167,7 @@ export function SerieAnual() {
                 className="barra-lleno"
                 style={{
                   width: `${(item.reclamos / maximo) * 100}%`,
-                  background: item.parcial ? "#0f6a4a" : "#1d1a16",
+                  background: "#161410",
                 }}
               />
             </span>
@@ -221,16 +221,16 @@ export function Resultados() {
   }
   const finalizados2026 = anio2026.aceptado + anio2026.archivado + anio2026.denegado;
   const partesGlobal = [
-    { nombre: "Archivado", valor: fin.archivado, color: "#c4b8a5" },
-    { nombre: "Denegado", valor: fin.denegado, color: "#9f1d14" },
-    { nombre: "Aceptado", valor: fin.aceptado, color: "#1c5c45" },
+    { nombre: "Archivado", valor: fin.archivado, color: "#8a847c" },
+    { nombre: "Denegado", valor: fin.denegado, color: "#c4784a" },
+    { nombre: "Aceptado", valor: fin.aceptado, color: "#161410" },
   ];
   const partes2026 = [
-    { nombre: "Archivado", valor: anio2026.archivado, color: "#c4b8a5" },
-    { nombre: "Denegado", valor: anio2026.denegado, color: "#9f1d14" },
-    { nombre: "Nuevos", valor: anio2026.nuevos, color: "#1d4e68" },
-    { nombre: "Aceptado", valor: anio2026.aceptado, color: "#1c5c45" },
-    { nombre: "En espera", valor: anio2026.enEspera, color: "#8a5a12" },
+    { nombre: "Archivado", valor: anio2026.archivado, color: "#8a847c" },
+    { nombre: "Denegado", valor: anio2026.denegado, color: "#c4784a" },
+    { nombre: "Nuevos", valor: anio2026.nuevos, color: "#a39e96" },
+    { nombre: "Aceptado", valor: anio2026.aceptado, color: "#161410" },
+    { nombre: "En espera", valor: anio2026.enEspera, color: "#3a342c" },
   ];
   const maxMotivo = Math.max(...motivos.motivos.map((item) => item.reclamos));
   const totalCanales = suma(canalesIngreso.canales.map((item) => item.reclamos));
@@ -369,7 +369,7 @@ export function Resultados() {
             <span className="barra-pista" aria-hidden="true">
               <span
                 className="barra-lleno"
-                style={{ width: `${(motivo.reclamos / maxMotivo) * 100}%`, background: "#1d4e68" }}
+                style={{ width: `${(motivo.reclamos / maxMotivo) * 100}%`, background: "#161410" }}
               />
             </span>
             <span className="num">{num(motivo.reclamos)}</span>

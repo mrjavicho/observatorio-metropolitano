@@ -45,16 +45,16 @@ export function LineaMensual({
                 x2={ANCHO - MARGEN.der}
                 y1={y(marca)}
                 y2={y(marca)}
-                stroke="#eadfce"
+                stroke="#efece6"
                 strokeWidth="1"
               />
               <text
                 x={MARGEN.izq - 8}
                 y={y(marca) + 4}
                 textAnchor="end"
-                fill="#5e574c"
+                fill="#4a453e"
                 fontSize="12"
-                fontFamily="Public Sans, sans-serif"
+                fontFamily="IBM Plex Sans, sans-serif"
               >
                 {marca}
               </text>
@@ -65,7 +65,7 @@ export function LineaMensual({
             x2={x(activo)}
             y1={MARGEN.arr}
             y2={MARGEN.arr + alto}
-            stroke="#1d1a16"
+            stroke="#161410"
             strokeOpacity="0.18"
           />
           {meses.map((mes, indice) => (
@@ -74,10 +74,10 @@ export function LineaMensual({
               x={x(indice)}
               y={ALTO - 8}
               textAnchor="middle"
-              fill={indice === activo ? "#1d1a16" : "#5e574c"}
+              fill={indice === activo ? "#161410" : "#4a453e"}
               fontSize="12"
               fontWeight={indice === activo ? 700 : 400}
-              fontFamily="Public Sans, sans-serif"
+              fontFamily="IBM Plex Sans, sans-serif"
             >
               {mes}
             </text>
@@ -95,7 +95,7 @@ export function LineaMensual({
                   points={solido}
                   fill="none"
                   stroke={serie.color}
-                  strokeWidth="2.6"
+                  strokeWidth="2.4"
                   strokeLinejoin="round"
                   strokeLinecap="round"
                 />
@@ -106,7 +106,7 @@ export function LineaMensual({
                     x2={x(ultimo)}
                     y2={y(serie.valores[ultimo])}
                     stroke={serie.color}
-                    strokeWidth="2.6"
+                    strokeWidth="2.4"
                     strokeDasharray="5 4"
                   />
                 ) : null}
@@ -119,7 +119,7 @@ export function LineaMensual({
                       cx={x(indice)}
                       cy={y(valor)}
                       r={encendido ? 5.5 : 3.5}
-                      fill={parcial ? "#fffaf3" : serie.color}
+                      fill={parcial ? "#ffffff" : serie.color}
                       stroke={serie.color}
                       strokeWidth="2"
                       onMouseEnter={() => setActivo(indice)}
@@ -142,10 +142,10 @@ export function LineaMensual({
                 x={x(10)}
                 y={y(serie.valores[10]) - 10}
                 textAnchor="middle"
-                fill="#0f6a4a"
+                fill="#161410"
                 fontSize="13"
                 fontWeight="700"
-                fontFamily="Public Sans, sans-serif"
+                fontFamily="IBM Plex Sans, sans-serif"
               >
                 349
               </text>

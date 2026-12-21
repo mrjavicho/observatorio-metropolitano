@@ -57,14 +57,14 @@ export function BarrasGrupo({
               x2={ANCHO - MARGEN.der}
               y1={y(marca)}
               y2={y(marca)}
-              stroke="#e3d5c2"
+              stroke="#efece6"
             />
-            <text x={MARGEN.izq - 8} y={y(marca) + 4} textAnchor="end" fontSize="12" fill="#5c564c">
+            <text x={MARGEN.izq - 8} y={y(marca) + 4} textAnchor="end" fontSize="12" fill="#4a453e">
               {formatearEje(marca)}
             </text>
           </g>
         ))}
-        <line x1={MARGEN.izq} x2={ANCHO - MARGEN.der} y1={yCero} y2={yCero} stroke="#1d1a16" />
+        <line x1={MARGEN.izq} x2={ANCHO - MARGEN.der} y1={yCero} y2={yCero} stroke="#161410" />
         {grupos.map((grupo, indice) => {
           const delGrupo = barras.filter((barra) => barra.grupo === grupo.id);
           const anchoBarra = Math.min(26, (anchoGrupo - 24) / Math.max(delGrupo.length, 1));
@@ -82,7 +82,6 @@ export function BarrasGrupo({
                     width={Math.max(anchoBarra - 4, 4)}
                     height={Math.max(Math.abs(yValor - yCero), 1.5)}
                     fill={barra.color}
-                    rx="2"
                   >
                     <title>
                       {grupo.etiqueta}, {barra.serie}: {formatearValor(barra.valor)}
@@ -95,7 +94,7 @@ export function BarrasGrupo({
                 y={ALTO - 14}
                 textAnchor="middle"
                 fontSize="13"
-                fill="#1d1a16"
+                fill="#161410"
               >
                 {grupo.etiqueta}
               </text>
